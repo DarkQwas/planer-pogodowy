@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pogodowy Planer Podróży</title>
+  </head>
+  <body>
+    <div id="map"></div>
+
+    <button id="panel-toggle" class="panel-toggle">
+      ☰ Moje cele podróży
+    </button>
+
+    <div id="side-panel" class="side-panel">
+      <h2>Pogodowy Planer Podróży</h2>
+
+      <div id="weather-info">
+        <p>Kliknij na mapie, aby pobrać pogodę</p>
+      </div>
+
+      <input id="note-input" type="text" placeholder="Twoja notatka" />
+
+      <button id="add-goal-btn">Dodaj do "Moje cele podróży"</button>
+
+      <p id="empty-goals-text">Lista celów jest pusta.</p>
+      <ul id="goals-list"></ul>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
